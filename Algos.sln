@@ -3,15 +3,19 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
 VisualStudioVersion = 17.14.36804.6
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ClassList", "Algos\ClassList.csproj", "{73F6D76C-4AF3-4044-A512-31362F8020D6}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Dynamic_Array", "Algos\Dynamic_Array.csproj", "{73F6D76C-4AF3-4044-A512-31362F8020D6}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Node", "Node\Node.csproj", "{DCEA5055-E07A-4AB3-87BA-B786BC68A5AA}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LinkedList", "Node\LinkedList.csproj", "{DCEA5055-E07A-4AB3-87BA-B786BC68A5AA}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Node_tail", "Node_tail\Node_tail.csproj", "{F8F3F0B3-9838-41F5-9E10-7D6CA807FEED}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LinkedList_Tail", "Node_tail\LinkedList_Tail.csproj", "{F8F3F0B3-9838-41F5-9E10-7D6CA807FEED}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Doubly_Node", "Doubly_Node\Doubly_Node.csproj", "{DCEE7908-5512-473A-86A8-812F0B0EF882}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Circle_Node", "Circle_Node\Circle_Node.csproj", "{FC0B007F-2CF2-4EBD-BB20-48BD3E37751F}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CyclicLinkedList", "Circle_Node\CyclicLinkedList.csproj", "{FC0B007F-2CF2-4EBD-BB20-48BD3E37751F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StackByMassive", "StackByMassive\StackByMassive.csproj", "{BD907BE2-D8A6-40EC-A4ED-59F54CD0D816}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StackByLinkedList", "StackByLinkedList\StackByLinkedList.csproj", "{F39820F5-1AE6-467B-8883-7EABD0363E76}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -39,6 +43,14 @@ Global
 		{FC0B007F-2CF2-4EBD-BB20-48BD3E37751F}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{FC0B007F-2CF2-4EBD-BB20-48BD3E37751F}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{FC0B007F-2CF2-4EBD-BB20-48BD3E37751F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BD907BE2-D8A6-40EC-A4ED-59F54CD0D816}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BD907BE2-D8A6-40EC-A4ED-59F54CD0D816}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BD907BE2-D8A6-40EC-A4ED-59F54CD0D816}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BD907BE2-D8A6-40EC-A4ED-59F54CD0D816}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F39820F5-1AE6-467B-8883-7EABD0363E76}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F39820F5-1AE6-467B-8883-7EABD0363E76}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F39820F5-1AE6-467B-8883-7EABD0363E76}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F39820F5-1AE6-467B-8883-7EABD0363E76}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
