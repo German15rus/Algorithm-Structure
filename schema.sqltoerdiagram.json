@@ -1,0 +1,219 @@
+{
+  "app": "dbdiga",
+  "version": 1,
+  "sql": "-- Example: a small e-commerce schema\nCREATE TABLE users (\n  full_name     text,\n  user_id     integer KEY NOT NULL,\n  profile_picture real\n);\n\n\n\n\n\n\nCREATE TABLE like (\n  user_id integer PRIMARY KEY,\n  post_id integer,\n  date date\n);\n\nCREATE TABLE settings (\n  user_id integer,\n  content text,\n  setUser_id text);\n\nCREATE TABLE notifications (\n  user_id integer PRIMARY KEY,\n  content text,\n  date date\n);\n\nCREATE TABLE posts (\n  post_id integer,\n  media text,\n  id_user text\n);\n\nCREATE TABLE stories (\n  user_id integer PRIMARY KEY,\n  story_id integer,\n  live_time time,\n  media \n);\n\nCREATE TABLE messages (\n  user_id integer PRIMARY KEY,\n  users_id integer,\n  date date,\n  content text\n);\n\nCREATE TABLE comment (\n  user_id integer,\n  date date,\n  post_id integer,\n  content text\n);\n",
+  "dialect": "postgres",
+  "positions": {
+    "users": {
+      "x": 1641,
+      "y": -614
+    },
+    "like": {
+      "x": 1999,
+      "y": -401
+    },
+    "notifications": {
+      "x": 2237,
+      "y": -927
+    },
+    "posts": {
+      "x": 1472,
+      "y": -438
+    },
+    "stories": {
+      "x": 1467,
+      "y": -272
+    },
+    "messages": {
+      "x": 1988,
+      "y": -784
+    },
+    "comment": {
+      "x": 1995,
+      "y": -588
+    },
+    "settings": {
+      "x": 1467,
+      "y": -819
+    }
+  },
+  "camera": {
+    "x": -816,
+    "y": 775,
+    "scale": 0.6928
+  },
+  "annotations": [],
+  "hidden": [],
+  "manualLinks": [
+    {
+      "from": {
+        "table": "users",
+        "col": "user_id"
+      },
+      "to": {
+        "table": "like",
+        "col": "user_id"
+      }
+    },
+    {
+      "from": {
+        "table": "users",
+        "col": "user_id"
+      },
+      "to": {
+        "table": "messages",
+        "col": "user_id"
+      }
+    },
+    {
+      "from": {
+        "table": "users",
+        "col": "user_id"
+      },
+      "to": {
+        "table": "stories",
+        "col": "user_id"
+      }
+    },
+    {
+      "from": {
+        "table": "users",
+        "col": "user_id"
+      },
+      "to": {
+        "table": "messages",
+        "col": "users_id"
+      }
+    },
+    {
+      "from": {
+        "table": "like",
+        "col": "date"
+      },
+      "to": {
+        "table": "notifications",
+        "col": "date"
+      }
+    },
+    {
+      "from": {
+        "table": "messages",
+        "col": "date"
+      },
+      "to": {
+        "table": "notifications",
+        "col": "date"
+      }
+    },
+    {
+      "from": {
+        "table": "comment",
+        "col": "user_id"
+      },
+      "to": {
+        "table": "users",
+        "col": "user_id"
+      }
+    },
+    {
+      "from": {
+        "table": "notifications",
+        "col": "date"
+      },
+      "to": {
+        "table": "comment",
+        "col": "date"
+      }
+    },
+    {
+      "from": {
+        "table": "users",
+        "col": "user_id"
+      },
+      "to": {
+        "table": "posts",
+        "col": "id_user"
+      }
+    },
+    {
+      "from": {
+        "table": "stories",
+        "col": "story_id"
+      },
+      "to": {
+        "table": "comment",
+        "col": "post_id"
+      }
+    },
+    {
+      "from": {
+        "table": "posts",
+        "col": "post_id"
+      },
+      "to": {
+        "table": "comment",
+        "col": "post_id"
+      }
+    },
+    {
+      "from": {
+        "table": "posts",
+        "col": "post_id"
+      },
+      "to": {
+        "table": "like",
+        "col": "post_id"
+      }
+    },
+    {
+      "from": {
+        "table": "stories",
+        "col": "story_id"
+      },
+      "to": {
+        "table": "like",
+        "col": "post_id"
+      }
+    },
+    {
+      "from": {
+        "table": "users",
+        "col": "user_id"
+      },
+      "to": {
+        "table": "notifications",
+        "col": "user_id"
+      }
+    },
+    {
+      "from": {
+        "table": "settings",
+        "col": "user_id"
+      },
+      "to": {
+        "table": "settings",
+        "col": "setUser_id"
+      }
+    },
+    {
+      "from": {
+        "table": "users",
+        "col": "user_id"
+      },
+      "to": {
+        "table": "settings",
+        "col": "user_id"
+      }
+    }
+  ],
+  "colors": {
+    "settings": "green",
+    "like": "red",
+    "stories": "amber",
+    "posts": "amber",
+    "comment": "red",
+    "users": "blue",
+    "notifications": "green",
+    "messages": "red"
+  }
+}
